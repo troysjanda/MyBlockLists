@@ -1,6 +1,6 @@
 ! Title: Xpi Yahoo Complete Filters
 ! Expires: 6 days
-! Last modified: mon, 02 Nov, 2026 14:25:15 -0800 GMT
+! Last modified: Tue, 24 Nov, 2026 12:21:15 -0800 GMT
 ! License: https://github.com/troysjanda/MyBlockLists/blob/master/LICENSE
 ! -- Start Filters --
 answers.yahoo.com###ya-qpage-textads
@@ -234,6 +234,7 @@ www.yahoo.com##.user-intent-options
 www.yahoo.com##.userintent-tooltip-box
 www.yahoo.com##.wafer-fetch-target-complete.drawer-fetch-target
 www.yahoo.com##.xl\:px-8.xl\:max-w-\[1376px\].lg\:px-6.lg\:max-w-\[1000px\].lg\:mx-auto.flex.relative.no-scrollbar
+www.yahoo.com##.ymp-uh-scout-widget-root--tip-end,important
 www.yahoo.com##[id^="mid-center-ad"]
 www.yahoo.com##body#news-content-app li:has(.inset-0)
 www.yahoo.com##body.font-yahoobeta > div.items-center:has(style)
@@ -401,6 +402,7 @@ yahoo.com##li[id^="ad-"]
 ||ads.yahoo.com^
 ||adss.yahoo.com^
 ||bf.us.y.atwola.com/adcount*
+||edge-prebid-pbd.g03.yahoodns.net^$xhr,domain=www.yahoo.com,important
 ||im.ov.yahoo.co.jp^
 ||mail.yahoo.com/mc/md.php?
 ||mail.yahoo.com/neo/mbimg?av/curveball/ds/
