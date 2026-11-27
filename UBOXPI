@@ -1,6 +1,6 @@
 ! Title: Xpi uBo Personal Filters
 ! Expires: 6 days
-! Last modified: Tue, 24 Nov, 2026 12:22:15 -0800 GMT
+! Last modified: Fri, 27 Nov, 2026 13:48:15 -0800 GMT
 ! License: https://github.com/troysjanda/MyBlockLists/blob/master/LICENSE
 ! -- Start Filters --
 /metaPixeltracker.js$/$script,first-party
@@ -250,6 +250,8 @@ www.fieldgulls.com##.tab-bar-fixed.c-tab-bar
 www.forbes.com##.page-loaded
 www.fosshub.com##.ad-alt > form
 www.foxbusiness.com##.is-programming.alert-banner
+www.foxnews.com##+js(acs, document.createElement, admiral)
+www.foxnews.com##+js(set, admiral, noopFunc)
 www.foxnews.com##.commenting-nation-promo
 www.foxnews.com##.for-you-module
 www.foxnews.com##.four-items.topic-bucket
