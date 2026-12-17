@@ -1,6 +1,6 @@
 ! Title: Xpi uBo Personal Filters
 ! Expires: 6 days
-! Last modified: Fri, 27 Nov, 2026 14:37:15 -0800 GMT
+! Last modified: Thu, 17 Dec, 2026 15:34:15 -0800 GMT
 ! License: https://github.com/troysjanda/MyBlockLists/blob/master/LICENSE
 ! -- Start Filters --
 /metaPixeltracker.js$/$script,first-party
@@ -498,6 +498,7 @@ youtube.com##ytd-yoodle-renderer > ytd-logo:remove-attr(hidden)
 ||api.chated.io/sdk/v1/popups/*$subdocument
 ||api.community.fox.com/embed/hedgehog-reactions.js$script,important
 ||appmetrica.yandex.com^
+||assets.zephr.com^$3p,script
 ||athwartwhoafat.com^$important
 ||atwola.com^
 ||banananalytics.com^$important
@@ -506,7 +507,6 @@ youtube.com##ytd-yoodle-renderer > ytd-logo:remove-attr(hidden)
 ||bilsyndication.com^
 ||bizpanda.com
 ||boilingcredit.com^
-||brightcove.com^$domain=yahoo.com
 ||c.thumbs.redditmedia.com/UNcO-h_QcS9PD-Gn.jpg$image
 ||carvecakes.com^
 ||clksite.com^$important
