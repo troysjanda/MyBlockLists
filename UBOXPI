@@ -1,6 +1,6 @@
 ! Title: Xpi uBo Personal Filters
 ! Expires: 6 days
-! Last modified: Fri, 18 Dec, 2026 10:14:15 -0800 GMT
+! Last modified: Fri, 18 Dec, 2026 15:42:15 -0800 GMT
 ! License: https://github.com/troysjanda/MyBlockLists/blob/master/LICENSE
 ! -- Start Filters --
 /metaPixeltracker.js$/$script,first-party
@@ -252,7 +252,6 @@ www.fosshub.com##.ad-alt > form
 www.foxbusiness.com##.is-programming.alert-banner
 www.foxnews.com##+js(acs, document.createElement, admiral)
 www.foxnews.com##+js(set, admiral, noopFunc)
-www.foxnews.com##.commenting-nation-promo
 www.foxnews.com##.for-you-module
 www.foxnews.com##.four-items.topic-bucket
 www.foxnews.com##.is-breaking-email.alert-banner
@@ -494,7 +493,6 @@ youtube.com##ytd-yoodle-renderer > ytd-logo:remove-attr(hidden)
 ||analytics.gandi.net^
 ||analytics.pointdrive.linkedin.com^
 ||api.chated.io/sdk/v1/popups/*$subdocument
-||api.community.fox.com/embed/hedgehog-reactions.js$script,important
 ||appmetrica.yandex.com^
 ||assets.zephr.com^$3p,script
 ||athwartwhoafat.com^$important
