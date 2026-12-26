@@ -1,6 +1,6 @@
 ! Title: Xpi uBo Personal Filters
 ! Expires: 6 days
-! Last modified: Fri, 18 Dec, 2026 15:42:15 -0800 GMT
+! Last modified: Fri, 25 Dec, 2026 19:47:15 -0800 GMT
 ! License: https://github.com/troysjanda/MyBlockLists/blob/master/LICENSE
 ! -- Start Filters --
 /metaPixeltracker.js$/$script,first-party
@@ -361,7 +361,6 @@ x.com##.r-is05cd.r-cnw61z.r-1xfd6ze.r-wkklz9.css-175oi2r
 x.com##[aria-label^="Edit image"]
 x.com##div[data-testid="homeTimeline-adblockNotice"]
 x.com##html:style(overflow-y: scroll !important;)
-x.com#@#+js(prevent-window-open, /\.php\b.*_blank/)
 youtube.com###attached-survey
 youtube.com###avatar-container
 youtube.com###channel-info:style(padding: 4px 0 !important;)
